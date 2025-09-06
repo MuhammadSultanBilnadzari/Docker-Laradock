@@ -1,0 +1,5 @@
+2025/09/06 07:11:20 [warn] 9#9: conflicting server name "localhost" on 0.0.0.0:80, ignored
+2025/09/06 07:11:20 [warn] 9#9: conflicting server name "localhost" on [::]:80, ignored
+2025/09/06 07:16:59 [warn] 9#9: conflicting server name "localhost" on 0.0.0.0:80, ignored
+2025/09/06 07:16:59 [warn] 9#9: conflicting server name "localhost" on [::]:80, ignored
+2025/09/06 07:17:44 [warn] 9#9: conflicting server name "localhost" on 0.0.0.0:80, ignored
